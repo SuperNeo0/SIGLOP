@@ -47,7 +47,7 @@ No necesitas instalar Python, Node.js ni MariaDB en Windows para ejecutar la ver
 Con Git:
 
 ```bash
-git clone https://github.com/SuperNeo0/SIGLOP
+git clone https://github.com/SuperNeo0/SIGLOP.git
 cd SIGLOP
 ```
 
