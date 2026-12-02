@@ -111,5 +111,4 @@ services:
 
 volumes:
   mariadb_data:
-    external: true
     name: siglop_mariadb_data

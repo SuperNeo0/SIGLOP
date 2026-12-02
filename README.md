@@ -15,6 +15,8 @@ Irineo Córdova Pech
 
 Nelinda Gutiérrez Calderón
 
+SuperNeo
+
 SIGLOP es una plataforma académica para gestionar procesos operativos de una terminal portuaria: contenedores, inventario de patio, operaciones, muelles y maniobras.
 
 ## 1. Tecnologías
@@ -47,7 +49,7 @@ No necesitas instalar Python, Node.js ni MariaDB en Windows para ejecutar la ver
 Con Git:
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
+git clone https://github.com/SuperNeo0/SIGLOP
 cd SIGLOP
 ```
 
