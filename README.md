@@ -12,6 +12,7 @@ Mtro. Ulises Morales Ramírez
 Alumnos
 
 Irineo Córdova Pech
+
 Nelinda Gutiérrez Calderón
 
 SIGLOP es una plataforma académica para gestionar procesos operativos de una terminal portuaria: contenedores, inventario de patio, operaciones, muelles y maniobras.
