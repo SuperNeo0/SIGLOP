@@ -15,8 +15,6 @@ Irineo Córdova Pech
 
 Nelinda Gutiérrez Calderón
 
-SuperNeo
-
 SIGLOP es una plataforma académica para gestionar procesos operativos de una terminal portuaria: contenedores, inventario de patio, operaciones, muelles y maniobras.
 
 ## 1. Tecnologías
