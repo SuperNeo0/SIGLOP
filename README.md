@@ -1,4 +1,12 @@
-# SIGLOP — Sistema Integral de Gestión de Logística Portuaria
+# SIGLOP — Sistema Integral de Gestión de Logística Portuaria 
+Proyecto académico
+Instituto Tecnológico Superior Progreso
+Programación Web
+DOCENTE
+Mtro. Ulises Morales Ramírez
+ALUMNOS
+Irineo Córdova Pech
+Nelinda Gutiérrez Calderón
 
 SIGLOP es una plataforma académica para gestionar procesos operativos de una terminal portuaria: contenedores, inventario de patio, operaciones, muelles y maniobras.
 
